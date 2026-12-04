@@ -1,5 +1,13 @@
 # Changelog
 
+### v6.6.4 (2026-12-04)
+
+**Bug fixes**:
+
+- \[PATCH] fix: pass inspect options to custom result formatter (● [7909648](https://github.com/corejslib/result/commit/7909648); 👬 zdm)
+
+Compare with the previous release: [v6.6.3...v6.6.4](https://github.com/corejslib/result/compare/v6.6.3...v6.6.4)
+
 ### v6.6.3 (2026-08-28)
 
 **Bug fixes:**
